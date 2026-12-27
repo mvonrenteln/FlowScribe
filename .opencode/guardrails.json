@@ -1,0 +1,13 @@
+{
+  "$schema": "./plugins/opencode-guardrails/schema/guardrails.schema.json",
+  "version": 1,
+  "extends": "npm-basic",
+  "models": {
+    "enabled": false
+  },
+  "privacy": {
+    "secrets": {
+      "protectedFiles": [".env", ".env.*", "*.pem", "*.key"]
+    }
+  }
+}
