@@ -1,0 +1,3 @@
+[submodule ".opencode/plugins/opencode-guardrails"]
+	path = .opencode/plugins/opencode-guardrails
+	url = https://github.com/mvonrenteln/opencode-guardrails.git
